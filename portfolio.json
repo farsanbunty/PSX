@@ -7,11 +7,11 @@
       "capital": 4999.94,
       "highest_price": 17.8757,
       "entry_time": "2026-12-16T09:49:27.369286+05:00",
-      "current_price": 17.84,
-      "current_value": 4959.52,
-      "unrealized_pnl": -40.42
+      "current_price": 17.77,
+      "current_value": 4940.06,
+      "unrealized_pnl": -59.88
     }
   },
   "realized_pnl": 0.0,
-  "nav": 19959.58
+  "nav": 19940.12
 }
