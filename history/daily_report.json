@@ -1,10 +1,10 @@
 {
-  "time": "2026-12-23T22:30:33.747551+05:00",
+  "time": "2026-12-24T22:24:22.545776+05:00",
   "cash": 15000.06,
-  "holdings_value": 4809.4,
-  "nav": 19809.46,
-  "total_pnl": -190.54,
-  "macro_score": -0.48,
+  "holdings_value": 4812.18,
+  "nav": 19812.24,
+  "total_pnl": -187.76,
+  "macro_score": 0.473,
   "holdings": {
     "PTC": {
       "entry_price": 17.8757,
@@ -12,9 +12,9 @@
       "capital": 4999.94,
       "highest_price": 17.8757,
       "entry_time": "2026-12-16T09:49:27.369286+05:00",
-      "current_price": 17.3,
-      "current_value": 4809.4,
-      "unrealized_pnl": -190.54
+      "current_price": 17.31,
+      "current_value": 4812.18,
+      "unrealized_pnl": -187.76
     }
   }
 }
