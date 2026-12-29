@@ -1,17 +1,6 @@
 {
-  "cash": 15000.060959999999,
-  "holdings": {
-    "PTC": {
-      "entry_price": 17.8757,
-      "quantity": 278,
-      "capital": 4999.94,
-      "highest_price": 17.8757,
-      "entry_time": "2026-12-16T09:49:27.369286+05:00",
-      "current_price": 17.22,
-      "current_value": 4787.16,
-      "unrealized_pnl": -212.78
-    }
-  },
-  "realized_pnl": 0.0,
-  "nav": 19787.22
+  "cash": 25078.63464709259,
+  "holdings": {},
+  "realized_pnl": 5078.633687092591,
+  "nav": 25078.63
 }
