@@ -122656,5 +122656,655 @@
         "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
       ]
     }
+  },
+  {
+    "symbol": "ENGRO",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "OGDC",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PPL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "LUCK",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HUBC",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PSO",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MCB",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UBL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HBL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SYS",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "EFERT",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UNITY",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "TGL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MLCF",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CHCC",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "ATRL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CNERGY",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "FFC",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HASCOL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "NML",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PAEL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "POL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PTC",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SNGP",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SSGC",
+    "action": "HOLD",
+    "reason": "Macro veto -0.455 / macro veto",
+    "time": "2027-01-01T23:22:25.694436+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.455,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Trade Disruptions, Taliban Policies Weigh on Afghanistan's Economy in 2026 - thekabultribune.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan GDP Surges on Strong Farm Output - Briefs Finance",
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "Why Pakistan Established the Defense Industrial Production and Regulatory Authority - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - economy.ac",
+        "Pakistan-China economic links falter as strategic ties flourish in 2026 - Nikkei Asia"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
   }
 ]
